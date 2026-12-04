@@ -1,8 +1,7 @@
 # vuer-yam-lift
 
 A CPU MuJoCo environment provider for the I2RT YAM cube-lift task. Task data is
-distributed through the DreamLake `fortyfive/yam-cube-lift` bundle and loaded at
-registration time.
+distributed through DreamLake and loaded at registration time. [YAM Cube Lift bundle](https://dreamlake.ai/fortyfive/bundles/yam-cube-lift)
 
 Install the provider in the consuming Python environment. Install the GitHub
 release of the Vuer Env interface on the same command line if needed.
