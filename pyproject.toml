@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vuer-yam-lift"
+version = "0.2.0"
+description = "YAM lifting task for vuer-env"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["vuer-env>=0.1.3,<0.2", "mujoco>=3.11,<4", "numpy>=1.26,<3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Repository = "https://github.com/fortyfive-labs/vuer-yam-lift"
